@@ -1,1 +1,1 @@
-Agregamos proyecto y creamos issues.
+Agregamos proyecto y creamos tareas.
